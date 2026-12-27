@@ -1,24 +1,36 @@
-# 👋 Hi there, I'm Torsten (@torstenkn)
+# Torsten Kneuss
 
-Welcome to my GitHub profile!
+I work in medical device quality at Bayer in Berlin, and I build software for the same field.
 
-## 🚀 About Me
-I'm passionate about **Medical Devices**, **Combination Products**, and **Software Development**—especially when these worlds intersect to improve patient outcomes. With nearly 30 years in the pharmaceutical and medical device industry, I've worked across Quality, Development, Vigilance, and Operations. These days, I'm diving deeper into **Python** and **Django** to explore how software can enhance quality systems and digital health solutions.
+I have spent 30 years in the pharmaceutical and medical device industry, across R&D, quality, operations and pharmacovigilance. My focus is medical devices and drug-device combination products. I also write Python and Django applications, mostly for problems I know from that work: compliance data, regulatory requirements and training management.
 
-## 💡 What I'm Into
-- 🔬 Quality and innovation in **Medical Devices** and **Drug-Device Combinations**
-- 🧑‍💻 Developing practical tools and prototypes using **Python**, **Django**, and modern web tech
-- 🌍 Digital transformation in pharma—where **AI**, **data**, and **compliance** meet
-- 👶 Coaching youth soccer and applying agile teamwork on and off the field
+## What I work on
 
-## 🤝 Let’s Collaborate
-I'm always open to contributing to interesting projects—especially those at the intersection of **healthcare**, **tech**, and **quality**. Whether it's a Django-based tool or a digital health idea, feel free to reach out.
+| Area | Topics |
+| --- | --- |
+| Regulatory and quality | MDR 2017/745, ISO 13485, ISO 14971, IEC 62366, ICH Q9, Q10 and Q12 |
+| Products | Medical devices, combination products, pharmaceutical packaging |
+| AI in regulated environments | Agentic coding, and what it takes to use AI in medical device development and pharmaceutical quality |
+| Software | Tools for device compliance data and training management |
 
-## 📫 Get in Touch
-- 🔗 [Connect with me on LinkedIn](https://www.linkedin.com/in/tkneuss/)
-- 🧠 Occasionally blogging, sharing insights, and posting thoughts on pharma, quality, and leadership
+**Currently exploring:** how to break a regulation or standard down into individual requirements and check which of them an existing set of documents already covers.
 
----
+## Tech stack
 
-> “Quality isn’t just a requirement—it’s a responsibility.”  
-Let’s build safer, smarter, and more innovative healthcare solutions—together.
+- **Backend:** Python, Django, PostgreSQL
+- **Frontend:** Tailwind CSS, Flowbite, Django Cotton
+- **Infrastructure:** Docker, Coolify, Traefik and Proxmox, self-hosted
+- **Automation:** n8n, coding agents
+
+## Speaking
+
+- **January 2027, London:** "Applying AI in Medical Device Development – Opportunities, Regulations, and Practical Lessons", PFS & Injectable Drug Devices Europe
+- **April 2027, Mannheim:** "Vom Coding-Agenten zum Quality-Agenten?" (in German), [3. Pharma KI-Konferenz](https://www.gmp-navigator.com/seminare/gmp-seminar-konferenz/pharma-ki-konferenz)
+
+## Get in touch
+
+I am interested in projects where healthcare, quality and software overlap, and in exchanging experience with people who use AI under GxP or MDR. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/tkneuss/).
+
+Away from the keyboard, I coach a youth football team.
+
+<sub>I use this account for both Bayer and personal projects. Views expressed here are my own.</sub>
